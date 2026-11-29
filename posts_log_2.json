@@ -19992,6 +19992,9 @@
    "1-5-3",
    "1-5-6"
   ],
-  "announced": false
+  "announced": false,
+  "result": "1-5-3",
+  "payout": 1400,
+  "hit": true
  }
 ]
