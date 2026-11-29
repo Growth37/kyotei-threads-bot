@@ -32904,7 +32904,11 @@
    "1-4-2",
    "1-4-3"
   ],
-  "views": {}
+  "views": {},
+  "result": "5-1-4",
+  "payout": 16220,
+  "hit": false,
+  "x_reply_posted": true
  },
  {
   "post_id": null,
