@@ -33010,6 +33010,10 @@
    "1-4-2",
    "1-4-3"
   ],
-  "views": {}
+  "views": {},
+  "result": "4-1-6",
+  "payout": 5760,
+  "hit": false,
+  "x_reply_posted": true
  }
 ]
