@@ -33063,7 +33063,11 @@
    "1-4-2",
    "1-4-3"
   ],
-  "views": {}
+  "views": {},
+  "result": "1-3-6",
+  "payout": 2190,
+  "hit": true,
+  "x_reply_posted": true
  },
  {
   "post_id": null,
