@@ -20124,6 +20124,9 @@
    "1-6-3",
    "1-6-5"
   ],
-  "announced": false
+  "announced": false,
+  "result": "3-1-2",
+  "payout": 10670,
+  "hit": false
  }
 ]
