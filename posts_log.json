@@ -33169,7 +33169,11 @@
    "1-3-2",
    "1-3-5"
   ],
-  "views": {}
+  "views": {},
+  "result": "1-5-3",
+  "payout": 830,
+  "hit": true,
+  "x_reply_posted": true
  },
  {
   "post_id": null,
