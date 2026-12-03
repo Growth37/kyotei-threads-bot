@@ -34119,6 +34119,10 @@
    "1-6-4",
    "1-6-5"
   ],
-  "views": {}
+  "views": {},
+  "result": "1-6-3",
+  "payout": 3810,
+  "hit": true,
+  "x_reply_posted": true
  }
 ]
