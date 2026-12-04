@@ -34384,6 +34384,10 @@
    "1-3-2",
    "1-3-5"
   ],
-  "views": {}
+  "views": {},
+  "result": "2-4-1",
+  "payout": 35180,
+  "hit": false,
+  "x_reply_posted": true
  }
 ]
