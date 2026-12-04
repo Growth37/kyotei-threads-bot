@@ -34331,7 +34331,11 @@
    "1-6-3",
    "1-6-5"
   ],
-  "views": {}
+  "views": {},
+  "result": "6-3-1",
+  "payout": 11610,
+  "hit": false,
+  "x_reply_posted": true
  },
  {
   "post_id": null,
