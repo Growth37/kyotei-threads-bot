@@ -34490,7 +34490,11 @@
    "1-6-3",
    "1-6-4"
   ],
-  "views": {}
+  "views": {},
+  "result": "1-4-6",
+  "payout": 700,
+  "hit": true,
+  "x_reply_posted": true
  },
  {
   "post_id": null,
