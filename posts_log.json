@@ -34914,6 +34914,10 @@
    "1-4-2",
    "1-4-3"
   ],
-  "views": {}
+  "views": {},
+  "result": "2-3-1",
+  "payout": 18200,
+  "hit": false,
+  "x_reply_posted": true
  }
 ]
