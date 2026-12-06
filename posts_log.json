@@ -34755,7 +34755,11 @@
    "1-6-2",
    "1-6-5"
   ],
-  "views": {}
+  "views": {},
+  "result": "1-2-5",
+  "payout": 770,
+  "hit": true,
+  "x_reply_posted": true
  },
  {
   "post_id": null,
