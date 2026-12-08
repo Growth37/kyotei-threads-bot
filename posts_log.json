@@ -35338,7 +35338,11 @@
    "1-5-3",
    "1-5-4"
   ],
-  "views": {}
+  "views": {},
+  "result": "1-5-4",
+  "payout": 3570,
+  "hit": true,
+  "x_reply_posted": true
  },
  {
   "post_id": null,
