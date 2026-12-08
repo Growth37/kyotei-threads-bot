@@ -35232,7 +35232,11 @@
    "1-3-2",
    "1-3-6"
   ],
-  "views": {}
+  "views": {},
+  "result": "2-1-6",
+  "payout": 6030,
+  "hit": true,
+  "x_reply_posted": true
  },
  {
   "post_id": null,
