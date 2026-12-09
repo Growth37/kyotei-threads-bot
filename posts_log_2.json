@@ -22389,7 +22389,10 @@
    "3-1-2",
    "3-1-5"
   ],
-  "announced": false
+  "announced": false,
+  "result": "1-5-3",
+  "payout": 660,
+  "hit": true
  },
  {
   "post_id": null,
