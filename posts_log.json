@@ -35815,7 +35815,11 @@
    "1-3-2",
    "1-3-4"
   ],
-  "views": {}
+  "views": {},
+  "result": "4-2-6",
+  "payout": 102190,
+  "hit": false,
+  "x_reply_posted": true
  },
  {
   "post_id": null,
