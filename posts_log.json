@@ -36133,7 +36133,11 @@
    "1-5-2",
    "1-5-4"
   ],
-  "views": {}
+  "views": {},
+  "result": "4-1-2",
+  "payout": 2200,
+  "hit": true,
+  "x_reply_posted": true
  },
  {
   "post_id": null,
