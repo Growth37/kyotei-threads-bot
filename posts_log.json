@@ -36982,6 +36982,7 @@
   "views": {},
   "result": "1-4-6",
   "payout": 2060,
-  "hit": false
+  "hit": false,
+  "x_reply_posted": true
  }
 ]
