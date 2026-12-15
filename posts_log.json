@@ -37191,7 +37191,11 @@
    "1-4-3",
    "1-4-6"
   ],
-  "views": {}
+  "views": {},
+  "result": "1-2-5",
+  "payout": 1750,
+  "hit": false,
+  "x_reply_posted": true
  },
  {
   "post_id": null,
