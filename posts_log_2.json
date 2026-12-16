@@ -24196,6 +24196,9 @@
    "5-1-2",
    "5-1-4"
   ],
-  "announced": false
+  "announced": false,
+  "result": "1-3-5",
+  "payout": 1490,
+  "hit": false
  }
 ]
