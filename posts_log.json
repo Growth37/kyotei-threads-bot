@@ -37773,6 +37773,10 @@
    "1-3-2",
    "1-3-4"
   ],
-  "views": {}
+  "views": {},
+  "result": "1-3-5",
+  "payout": 1220,
+  "hit": true,
+  "x_reply_posted": true
  }
 ]
