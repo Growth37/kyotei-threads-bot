@@ -37614,7 +37614,11 @@
    "1-6-2",
    "1-6-4"
   ],
-  "views": {}
+  "views": {},
+  "result": "2-3-1",
+  "payout": 27110,
+  "hit": false,
+  "x_reply_posted": true
  },
  {
   "post_id": null,
