@@ -24827,6 +24827,9 @@
    "2-3-1",
    "2-3-5"
   ],
-  "announced": false
+  "announced": false,
+  "result": "4-1-2",
+  "payout": 13260,
+  "hit": false
  }
 ]
