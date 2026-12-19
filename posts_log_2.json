@@ -24997,7 +24997,10 @@
    "1-6-3",
    "1-6-4"
   ],
-  "announced": false
+  "announced": false,
+  "result": "1-2-4",
+  "payout": 570,
+  "hit": false
  },
  {
   "post_id": null,
