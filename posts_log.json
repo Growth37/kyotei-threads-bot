@@ -38250,7 +38250,11 @@
    "1-5-3",
    "1-5-6"
   ],
-  "views": {}
+  "views": {},
+  "result": "1-2-4",
+  "payout": 2610,
+  "hit": false,
+  "x_reply_posted": true
  },
  {
   "post_id": null,
