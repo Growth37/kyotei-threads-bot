@@ -38462,6 +38462,10 @@
    "1-6-2",
    "1-6-3"
   ],
-  "views": {}
+  "views": {},
+  "result": "1-4-5",
+  "payout": 2120,
+  "hit": false,
+  "x_reply_posted": true
  }
 ]
