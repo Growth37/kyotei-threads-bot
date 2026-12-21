@@ -38727,6 +38727,10 @@
    "1-5-2",
    "1-5-4"
   ],
-  "views": {}
+  "views": {},
+  "result": "4-5-1",
+  "payout": 2700,
+  "hit": false,
+  "x_reply_posted": true
  }
 ]
