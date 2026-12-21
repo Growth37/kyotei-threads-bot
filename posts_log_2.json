@@ -25526,7 +25526,10 @@
    "6-1-3",
    "6-1-4"
   ],
-  "announced": false
+  "announced": false,
+  "result": "1-2-4",
+  "payout": 1310,
+  "hit": false
  },
  {
   "post_id": null,
@@ -25558,6 +25561,9 @@
    "3-1-2",
    "3-1-4"
   ],
-  "announced": false
+  "announced": false,
+  "result": "1-4-2",
+  "payout": 1620,
+  "hit": false
  }
 ]
