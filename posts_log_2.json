@@ -25763,7 +25763,10 @@
    "1-5-3",
    "1-5-4"
   ],
-  "announced": false
+  "announced": false,
+  "result": "1-2-4",
+  "payout": 1070,
+  "hit": true
  },
  {
   "post_id": null,
