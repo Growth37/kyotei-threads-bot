@@ -25718,7 +25718,10 @@
    "2-1-5",
    "2-1-6"
   ],
-  "announced": false
+  "announced": false,
+  "result": "1-5-6",
+  "payout": 3190,
+  "hit": true
  },
  {
   "post_id": null,
