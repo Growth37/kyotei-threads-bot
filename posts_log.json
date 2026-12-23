@@ -39574,6 +39574,10 @@
    "1-4-2",
    "1-4-5"
   ],
-  "views": {}
+  "views": {},
+  "result": "1-2-3",
+  "payout": 750,
+  "hit": true,
+  "x_reply_posted": true
  }
 ]
