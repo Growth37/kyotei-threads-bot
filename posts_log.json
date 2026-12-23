@@ -39366,7 +39366,8 @@
   "views": {},
   "result": "4-2-1",
   "payout": 21680,
-  "hit": false
+  "hit": false,
+  "x_reply_posted": true
  },
  {
   "post_id": null,
