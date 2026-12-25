@@ -40153,7 +40153,11 @@
    "1-4-2",
    "1-4-5"
   ],
-  "views": {}
+  "views": {},
+  "result": "1-3-2",
+  "payout": 2320,
+  "hit": false,
+  "x_reply_posted": true
  },
  {
   "post_id": null,
