@@ -26845,6 +26845,9 @@
    "5-1-2",
    "5-1-4"
   ],
-  "announced": false
+  "announced": false,
+  "result": "3-5-4",
+  "payout": 13750,
+  "hit": false
  }
 ]
