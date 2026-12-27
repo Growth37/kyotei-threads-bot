@@ -27147,7 +27147,10 @@
    "5-1-2",
    "5-1-3"
   ],
-  "announced": false
+  "announced": false,
+  "result": "1-5-4",
+  "payout": 5590,
+  "hit": false
  },
  {
   "post_id": null,
@@ -27189,6 +27192,9 @@
    "1-5-3",
    "1-5-4"
   ],
-  "announced": false
+  "announced": false,
+  "result": "1-2-3",
+  "payout": 1550,
+  "hit": true
  }
 ]
