@@ -41050,6 +41050,10 @@
    "1-3-2",
    "1-3-5"
   ],
-  "views": {}
+  "views": {},
+  "result": "1-2-6",
+  "payout": 1040,
+  "hit": true,
+  "x_reply_posted": true
  }
 ]
