@@ -40944,6 +40944,10 @@
    "1-6-2",
    "1-6-3"
   ],
-  "views": {}
+  "views": {},
+  "result": "1-6-3",
+  "payout": 850,
+  "hit": true,
+  "x_reply_posted": true
  }
 ]
