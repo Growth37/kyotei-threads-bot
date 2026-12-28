@@ -27414,6 +27414,9 @@
    "1-5-3",
    "1-5-4"
   ],
-  "announced": false
+  "announced": false,
+  "result": "2-1-5",
+  "payout": 3180,
+  "hit": false
  }
 ]
