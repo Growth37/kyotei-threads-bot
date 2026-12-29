@@ -41103,7 +41103,11 @@
    "1-3-2",
    "1-3-5"
   ],
-  "views": {}
+  "views": {},
+  "result": "1-2-5",
+  "payout": 4190,
+  "hit": true,
+  "x_reply_posted": true
  },
  {
   "post_id": null,
@@ -41152,6 +41156,10 @@
    "1-6-2",
    "1-6-3"
   ],
-  "views": {}
+  "views": {},
+  "result": "1-2-3",
+  "payout": 790,
+  "hit": true,
+  "x_reply_posted": true
  }
 ]
