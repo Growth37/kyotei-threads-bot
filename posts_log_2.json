@@ -28242,7 +28242,10 @@
    "2-4-1",
    "2-4-5"
   ],
-  "announced": false
+  "announced": false,
+  "result": "2-5-6",
+  "payout": 18770,
+  "hit": false
  },
  {
   "post_id": null,
